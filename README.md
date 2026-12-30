@@ -1,11 +1,11 @@
-# 👋 Hi there, I’m Yang Xi
+# Hi, I'm Yang Xi 👋
 
-I’m interested in machine learning, deep learning, computer vision, multimodal perception, AI agents, and AI application development.
+Master's student in Artificial Intelligence focusing on **3D Spatial Perception & Physical AI**, with interests spanning **Multimodal 3D Perception**, **Multi-Agent Cooperative Perception**, **End-to-End Perception-to-Action**, and **Vision-Language-Action (VLA)** models.
 
 ---
 
-## 🚀 About Me
+## 🔬 Focus & Interests
 
-- 🎓 Engineering master’s student in Artificial Intelligence
-- 🌱 Currently learning Python, model training, AI application development, and full-stack AI development
-- ⚡ Always trying to make my code, papers, and projects look more professional
+- **Multimodal 3D Perception**: Camera / LiDAR / 4D Radar fusion, 3D object detection, spatial representation (BEV / Occupancy), and perception robustness under sensor degradation.
+- **Cooperative Perception & Planning**: Communication-efficient and trustworthy multi-agent 3D perception supporting downstream decision-making and safe trajectory planning.
+- **End-to-End, VLA & World Models**: Exploring end-to-end visuomotor/planning models, Vision-Language-Action (VLA) architectures, and world models for embodied intelligence.
